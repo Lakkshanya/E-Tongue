@@ -1,0 +1,634 @@
+/* ================= General Body ================= */
+body {
+    font-family: "Poppins", sans-serif;
+    background: linear-gradient(135deg, #e0f7fa, #e8f5e9);
+    margin: 0;
+    padding: 0;
+    color: #333;
+}
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 20px auto;
+    text-align: center;
+    animation: fadeIn 1s ease-in-out;
+}
+
+/* ================= Navbar ================= */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 50px;
+    background: linear-gradient(135deg, #2e7d32, #4caf50);
+    color: white;
+    position: fixed;
+    width: calc(100% - 40px);
+    top: 15px;
+    left: 20px;
+    right: 20px;
+    z-index: 10;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.15);
+    border-radius: 15px;
+    animation: slideDown 0.8s ease-out;
+}
+
+.navbar-brand {
+    font-family: "Georgia", serif;
+    font-size: 1.8rem;
+    font-weight: bold;
+    letter-spacing: 1px;
+    margin: 0;
+}
+
+/* ================= Buttons ================= */
+.btn-primary,
+.btn-secondary {
+    background: linear-gradient(135deg, #4db6ac, #26a69a);
+    border: none;
+    color: white;
+    padding: 12px 28px;
+    border-radius: 30px;
+    cursor: pointer;
+    transition: all 0.3s ease-in-out;
+    font-size: 1rem;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+    text-transform: uppercase;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.btn-primary:hover,
+.btn-secondary:hover {
+    transform: translateY(-5px);
+    box-shadow: 0px 8px 20px rgba(0, 0, 0, 0.25);
+    background: linear-gradient(135deg, #26a69a, #009688);
+}
+
+/* ================= Sensor Table ================= */
+.table-responsive-wrapper {
+    width: 100%;
+    overflow-x: auto;
+    margin-top: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    background: linear-gradient(135deg, #ffffff, #fafafa);
+}
+
+.sensor-table {
+    width: 100%;
+    min-width: 600px;
+    border-collapse: collapse;
+    font-size: 15px;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.sensor-table th,
+.sensor-table td {
+    border: 1px solid #e0e0e0;
+    padding: 12px 15px;
+    text-align: center;
+}
+
+.sensor-table th {
+    background: linear-gradient(135deg, #26a69a, #4db6ac);
+    color: white;
+    text-transform: uppercase;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+}
+
+.sensor-table tr:nth-child(even) {
+    background: linear-gradient(135deg, #f9f9f9, #f5f5f5);
+}
+
+.sensor-table td {
+    color: #636262;
+}
+
+.sensor-table tr:hover {
+    background: linear-gradient(135deg, #e0f2f1, #b4e7e2);
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+/* ================= Prediction Card ================= */
+.prediction-card {
+    margin-top: 30px;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+    transition: all 0.5s ease;
+    font-size: 1.1rem;
+    width: 100%;
+    max-width: 800px;
+    animation: scaleIn 0.6s ease-out;
+}
+
+.prediction-card.safe {
+    background: linear-gradient(135deg, #e8f5e9, #c8e6c9);
+    border-left: 8px solid #4caf50;
+}
+
+.prediction-card.unsafe {
+    background: linear-gradient(135deg, #ffebee, #ffcdd2);
+    border-left: 8px solid #ef5350;
+}
+
+.prediction-card h2 {
+    color: #333;
+    margin-bottom: 15px;
+    text-align: center;
+}
+
+.prediction-card p {
+    margin: 8px 0;
+    color: #555;
+    text-align: center;
+}
+
+.prediction-card strong {
+    color: #2e7d32;
+}
+
+.prediction-card.unsafe strong {
+    color: #c62828;
+}
+
+/* ================= Home Page - Enhanced (Revised) ================= */
+.home-page-container {
+    min-height: 100vh;
+    position: relative;
+    overflow: hidden;
+    /* Static background image */
+    background-image: url('C:\\Users\\Rishi Narayana\\OneDrive\\Desktop\\E-Tongue\\frontend\\src\\assets\\issue37-26-1.jpg'); /* Using the first image URL */
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+/* REMOVED: .hero-background-slideshow and .hero-background-image */
+/* REMOVED: @keyframes imageSlideshow */
+
+
+.hero-section {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    flex-direction: column;
+    color: #fff;
+    overflow: hidden;
+    padding-top: 60px;
+    z-index: 2; /* Ensure hero content is above background */
+    background: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.6)); /* Darker overlay for text visibility */
+}
+
+.hero-section h1 {
+    font-family: "Playfair Display", serif;
+    font-size: 5rem;
+    color: #c7b8b8; /* Changed to pure white */
+    margin-bottom: 20px;
+    letter-spacing: 3px;
+    text-align: center;
+    text-shadow: none; /* Removed text-shadow */
+}
+
+.hero-buttons {
+    display: flex;
+    gap: 20px;
+    margin-top: 30px;
+    animation: fadeInUp 1s ease-out 0.5s both;
+}
+
+.hero-buttons .btn-primary {
+    background: linear-gradient(135deg, rgba(255, 255, 255, 0.2), rgba(255, 255, 255, 0.1));
+    backdrop-filter: blur(10px);
+    border: 2px solid rgba(255, 255, 255, 0.3);
+    transition: all 0.4s ease;
+}
+
+.hero-buttons .btn-primary:hover {
+    background: linear-gradient(135deg, rgba(255, 255, 255, 0.3), rgba(255, 255, 255, 0.2));
+    transform: translateY(-8px) scale(1.05);
+}
+
+.scroll-down {
+    position: absolute;
+    bottom: 40px;
+    font-size: 1.3rem;
+    color: white;
+    animation: bounce 2s infinite;
+    text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.5);
+}
+
+@keyframes bounce {
+    0%, 100% {
+        transform: translateY(0);
+    }
+    50% {
+        transform: translateY(15px);
+    }
+}
+
+/* Floating elements replacement for emojis */
+.floating-shape {
+    position: absolute;
+    border-radius: 50%;
+    background: linear-gradient(135deg, rgba(255, 255, 255, 0.2), rgba(255, 255, 255, 0.1));
+    animation: float 8s infinite ease-in-out;
+    pointer-events: none;
+    z-index: 1;
+}
+
+.floating-shape:nth-child(1) {
+    width: 80px;
+    height: 80px;
+    top: 10%;
+    left: 5%;
+    animation-delay: 0s;
+    animation-duration: 12s;
+}
+
+.floating-shape:nth-child(2) {
+    width: 120px;
+    height: 120px;
+    top: 30%;
+    left: 20%;
+    animation-delay: 2s;
+    animation-duration: 15s;
+}
+
+.floating-shape:nth-child(3) {
+    width: 60px;
+    height: 60px;
+    top: 50%;
+    left: 35%;
+    animation-delay: 4s;
+    animation-duration: 10s;
+}
+
+.floating-shape:nth-child(4) {
+    width: 100px;
+    height: 100px;
+    top: 70%;
+    left: 50%;
+    animation-delay: 1s;
+    animation-duration: 14s;
+}
+
+.floating-shape:nth-child(5) {
+    width: 70px;
+    height: 70px;
+    top: 85%;
+    left: 65%;
+    animation-delay: 3s;
+    animation-duration: 11s;
+}
+
+@keyframes float {
+    0% {
+        transform: translate(0, 0) rotate(0deg);
+    }
+    33% {
+        transform: translate(30px, 40px) rotate(120deg);
+    }
+    66% {
+        transform: translate(-20px, 60px) rotate(240deg);
+    }
+    100% {
+        transform: translate(0, 0) rotate(360deg);
+    }
+}
+
+.history-section {
+    background: linear-gradient(135deg, #fdfdfd, #f8f9fa);
+    padding: 100px 20px;
+    text-align: center;
+    opacity: 0;
+    transform: translateY(80px);
+    transition: opacity 1s ease-out, transform 1s ease-out;
+    box-shadow: 0 -5px 20px rgba(0, 0, 0, 0.05);
+    position: relative;
+    z-index: 2;
+}
+
+.history-section.animate {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.history-section h2 {
+    font-family: "Playfair Display", serif;
+    font-size: 3.5rem;
+    color: #2e7d32;
+    margin-bottom: 40px;
+    position: relative;
+    animation: slideInFromLeft 1s ease-out;
+}
+
+.history-section h2::after {
+    content: '';
+    position: absolute;
+    left: 50%;
+    bottom: -10px;
+    transform: translateX(-50%);
+    width: 80px;
+    height: 4px;
+    background: linear-gradient(135deg, #4db6ac, #26a69a);
+    border-radius: 2px;
+    transition: width 0.6s ease;
+}
+
+.history-section.animate h2::after {
+    width: 120px;
+}
+
+.history-section p {
+    font-size: 1.2rem;
+    max-width: 900px;
+    margin: 0 auto 60px auto;
+    line-height: 2;
+    color: #7dc983;
+    animation: fadeIn 1s ease-out 0.3s both;
+}
+
+.history-images {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+    margin-bottom: 40px;
+    animation: fadeIn 1s ease-out 0.6s both;
+}
+
+.history-images img {
+    width: 100%;
+    max-width: 300px;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 15px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+    transition: all 0.4s ease;
+    transform: perspective(1000px) rotateY(0deg);
+}
+
+.history-images img:hover {
+    transform: perspective(1000px) rotateY(10deg) scale(1.05);
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.2);
+}
+
+.ayurveda-practice {
+    background: linear-gradient(135deg, #e8f5e9, #f1f8e9);
+    margin: 60px auto;
+    padding: 50px;
+    border-radius: 20px;
+    max-width: 900px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+    text-align: left;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 30px;
+    opacity: 0;
+    transform: translateY(100px);
+    transition: all 0.8s ease-out;
+    position: relative;
+    z-index: 2;
+    overflow: hidden;
+}
+
+.ayurveda-practice::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(90deg, transparent, rgba(255,255,255,0.4), transparent);
+    transition: left 0.8s ease;
+}
+
+.ayurveda-practice:hover::before {
+    left: 100%;
+}
+
+@media (min-width: 768px) {
+    .ayurveda-practice {
+        flex-direction: row;
+        align-items: flex-start;
+    }
+    .ayurveda-practice:nth-child(even) {
+        flex-direction: row-reverse;
+    }
+}
+
+.ayurveda-practice.animate {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.ayurveda-practice h3 {
+    font-family: "Playfair Display", serif;
+    font-size: 2.2rem;
+    color: #26a69a;
+    margin-bottom: 20px;
+    text-align: center;
+    width: 100%;
+}
+
+@media (min-width: 768px) {
+    .ayurveda-practice h3 {
+        text-align: left;
+    }
+    .ayurveda-practice:nth-child(even) h3 {
+        text-align: right;
+    }
+}
+
+.ayurveda-practice p {
+    font-size: 1.1rem;
+    line-height: 1.8;
+    color: #555;
+    margin: 0;
+    flex: 1;
+}
+
+.ayurveda-practice img {
+    width: 100%;
+    max-width: 400px;
+    min-width: 250px;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 15px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+    transition: all 0.4s ease;
+    flex-shrink: 0;
+}
+
+.ayurveda-practice img:hover {
+    transform: scale(1.05) rotate(-2deg);
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.25);
+}
+
+/* ================= Results Page ================= */
+.results-page {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+    padding-top: 100px;
+    transition: background-color 0.8s ease-in-out;
+    background: linear-gradient(135deg, #f4f4f4, #e9ecef);
+    padding-bottom: 50px;
+}
+
+.bg-red {
+    background: linear-gradient(135deg, #ffe6e6, #ffcccc);
+}
+
+.bg-green {
+    background: linear-gradient(135deg, #e6ffe6, #ccffcc);
+}
+
+.container {
+    width: 90%;
+    max-width: 900px;
+    margin: 20px auto;
+    padding: 30px;
+    background: linear-gradient(135deg, #ffffff, #fafafa);
+    border-radius: 12px;
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.1);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 30px;
+}
+
+h1 {
+    text-align: center;
+    color: #01380c;
+    margin-bottom: 20px;
+    font-family: "Playfair Display", serif;
+    font-size: 3.5rem;
+    background: linear-gradient(135deg, #a4faa4, #7bfcbc);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.1);
+}
+
+.loading-message,
+.no-data-message {
+    text-align: center;
+    margin-top: 30px;
+    font-size: 1.2em;
+    color: #196007;
+    animation: pulse 1.5s infinite alternate;
+}
+
+@keyframes pulse {
+    0% {
+        opacity: 0.7;
+    }
+    100% {
+        opacity: 1;
+    }
+}
+
+/* ================= Enhanced Animations ================= */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(-20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes slideDown {
+    from {
+        transform: translateY(-100px);
+        opacity: 0;
+    }
+    to {
+        transform: translateY(0);
+        opacity: 1;
+    }
+}
+
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(40px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes slideInFromLeft {
+    from {
+        opacity: 0;
+        transform: translateX(-100px);
+    }
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+@keyframes scaleIn {
+    from {
+        opacity: 0;
+        transform: scale(0.8);
+    }
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+/* Particle background effect */
+.particle {
+    position: absolute;
+    background: linear-gradient(135deg, rgba(255, 255, 255, 0.4), rgba(255, 255, 255, 0.2));
+    border-radius: 50%;
+    animation: particleFloat 20s infinite linear;
+    pointer-events: none;
+    z-index: 1;
+}
+
+@keyframes particleFloat {
+    0% {
+        transform: translateY(100vh) rotate(0deg);
+    }
+    100% {
+        transform: translateY(-100px) rotate(360deg);
+    }
+}
+
+/* Ensure content stays above the background patterns */
+.hero-section {
+    position: relative;
+    z-index: 2;
+}
+
+.history-section {
+    position: relative;
+    z-index: 2;
+}
+
+/* Optional: Add a subtle border glow effect */
+.home-page-container {
+    box-shadow:
+        inset 0 0 100px rgba(255, 255, 255, 0.1),
+        inset 0 0 200px rgba(255, 255, 255, 0.05);
+}
