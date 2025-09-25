@@ -26,3 +26,8 @@ npm install
 2. Project Deployment
 npm run dev
 
+# firebase setup 
+
+1. create a realtime db from firebase console under the project name and then generate a private key and addd the key file in backend folder 
+
+2. place the realtime db url in the firebase.js file (inside backend) and in the api.ts file under the services folder inside the frontend
